@@ -1,0 +1,7 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Host & Sitemap
+Sitemap: https://kollaguntamunisekhar.dev/sitemap.xml
